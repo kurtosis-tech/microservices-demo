@@ -147,7 +147,7 @@ numpy==1.26.4
     #   langchain-community
     #   langchain-google-alloydb-pg
     #   pgvector
-orjson==3.10.3
+orjson==3.13.0
     # via langsmith
 packaging==23.2
     # via
